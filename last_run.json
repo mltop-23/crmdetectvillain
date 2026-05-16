@@ -1,0 +1,4062 @@
+[
+  {
+    "row": 739,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Силкин Дмитрий",
+    "fio": "Силкин Дмитрий",
+    "phone": "9936109137",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "06.03.26 23:01",
+    "comment": "",
+    "reason": "админ Силкин Дмитрий начислил +3000 САМОМУ СЕБЕ",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Силкин Дмитрий начислил +3000 САМОМУ СЕБЕ"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 851,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Готин Егор",
+    "fio": "Силкин Дмитрий",
+    "phone": "9936109137",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:19",
+    "comment": "",
+    "reason": "админ Готин Егор начислил +3000 коллеге (Силкин Дмитрий)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Готин Егор начислил +3000 коллеге (Силкин Дмитрий)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +12000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 646,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "11.03.26 10:25",
+    "comment": "**9165. акция колесо фортуны",
+    "reason": "админ Ананьин Дмитрий Алексеевич начислил +2000 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Ананьин Дмитрий Алексеевич начислил +2000 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 765,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9113346012",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "06.03.26 09:45",
+    "comment": "",
+    "reason": "админ Ананьин Дмитрий Алексеевич начислил +2000 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Ананьин Дмитрий Алексеевич начислил +2000 коллеге (Готин Егор Алексеевич)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 771,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Силкин Дмитрий",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9113346012",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "05.03.26 22:28",
+    "comment": "",
+    "reason": "админ Силкин Дмитрий начислил +2000 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Силкин Дмитрий начислил +2000 коллеге (Готин Егор Алексеевич)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +4500)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 821,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Готин Егор",
+    "fio": "Силкин Дмитрий",
+    "phone": "9936109137",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "04.03.26 00:21",
+    "comment": "",
+    "reason": "админ Готин Егор начислил +2000 коллеге (Силкин Дмитрий)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Готин Егор начислил +2000 коллеге (Силкин Дмитрий)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +8000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 185,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Герасимов Виктор",
+    "fio": "Куренков Артур Сергеевич",
+    "phone": "9932230678",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "26.03.26 02:01",
+    "comment": "Акция ДАРИМ УДВОЕНИЕ ПОПОЛНЕНИЯ",
+    "reason": "админ Герасимов Виктор начислил +1000 коллеге (Куренков Артур Сергеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Герасимов Виктор начислил +1000 коллеге (Куренков Артур Сергеевич)"
+      }
+    ]
+  },
+  {
+    "row": 360,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Готин Егор",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "21.03.26 07:46",
+    "comment": "",
+    "reason": "админ Готин Егор начислил +1000 САМОМУ СЕБЕ",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Готин Егор начислил +1000 САМОМУ СЕБЕ"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 472,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Готин Егор",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 900.0,
+    "balance": 0.0,
+    "date": "16.03.26 20:21",
+    "comment": "",
+    "reason": "админ Готин Егор начислил +900 САМОМУ СЕБЕ",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Готин Егор начислил +900 САМОМУ СЕБЕ"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +900 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 908,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Силкин Дмитрий",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9113346012",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "01.03.26 10:37",
+    "comment": "",
+    "reason": "админ Силкин Дмитрий начислил +800 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Силкин Дмитрий начислил +800 коллеге (Готин Егор Алексеевич)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 50,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Куренков Артур",
+    "fio": "Герасимов Виктор Юрьевич",
+    "phone": "9774136747",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "29.03.26 20:01",
+    "comment": "РИЗ - пополнение на 1000",
+    "reason": "админ Куренков Артур начислил +700 коллеге (Герасимов Виктор Юрьевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Куренков Артур начислил +700 коллеге (Герасимов Виктор Юрьевич)"
+      }
+    ]
+  },
+  {
+    "row": 147,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Струнина Полина",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "27.03.26 09:28",
+    "comment": "пополнение 1000",
+    "reason": "админ Струнина Полина начислил +700 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Струнина Полина начислил +700 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 266,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Куренков Артур",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "23.03.26 23:36",
+    "comment": "Риз - пополнение на 1000",
+    "reason": "админ Куренков Артур начислил +700 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Куренков Артур начислил +700 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 552,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Герасимов Виктор",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "14.03.26 17:57",
+    "comment": "за пополнения на 1000р",
+    "reason": "админ Герасимов Виктор начислил +700 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Герасимов Виктор начислил +700 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 484,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Готин Егор",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9113346012",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "16.03.26 16:19",
+    "comment": "",
+    "reason": "админ Готин Егор начислил +500 САМОМУ СЕБЕ",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Готин Егор начислил +500 САМОМУ СЕБЕ"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 907,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Силкин Дмитрий",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9113346012",
+    "bonus": 300.0,
+    "balance": 0.0,
+    "date": "01.03.26 10:44",
+    "comment": "",
+    "reason": "админ Силкин Дмитрий начислил +300 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Силкин Дмитрий начислил +300 коллеге (Готин Егор Алексеевич)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+300 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +300 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 492,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Куренков Артур",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "15.03.26 23:22",
+    "comment": "Риз",
+    "reason": "админ Куренков Артур начислил +200 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Куренков Артур начислил +200 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 540,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Герасимов Виктор",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "14.03.26 19:46",
+    "comment": "\"Акция\" Оставил отзыв в 2GIS,Google Map",
+    "reason": "админ Герасимов Виктор начислил +200 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Герасимов Виктор начислил +200 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 411,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Иванова Вера",
+    "fio": "Герасимов Виктор Юрьевич",
+    "phone": "9774136747",
+    "bonus": 176.0,
+    "balance": 0.0,
+    "date": "19.03.26 08:27",
+    "comment": "такси",
+    "reason": "админ Иванова Вера начислил +176 коллеге (Герасимов Виктор Юрьевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Иванова Вера начислил +176 коллеге (Герасимов Виктор Юрьевич)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+176 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 570,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Герасимов Виктор",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "14.03.26 09:05",
+    "comment": "",
+    "reason": "админ Герасимов Виктор начислил +100 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Герасимов Виктор начислил +100 коллеге (Готин Егор Алексеевич)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 617,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Куренков Артур",
+    "fio": "Готин Егор Алексеевич",
+    "phone": "9911809165",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "12.03.26 15:13",
+    "comment": "Колесо",
+    "reason": "админ Куренков Артур начислил +100 коллеге (Готин Егор Алексеевич)",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Куренков Артур начислил +100 коллеге (Готин Егор Алексеевич)"
+      }
+    ]
+  },
+  {
+    "row": 662,
+    "severity": "CRITICAL",
+    "rule": "SELF_OR_COLLEAGUE",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Ананьин Дмитрий Алексеевич",
+    "phone": "9157780689",
+    "bonus": 1.0,
+    "balance": 0.0,
+    "date": "10.03.26 13:28",
+    "comment": "Тест бонусов",
+    "reason": "админ Ананьин Дмитрий Алексеевич начислил +1 САМОМУ СЕБЕ",
+    "all_rules": [
+      {
+        "rule": "SELF_OR_COLLEAGUE",
+        "severity": "CRITICAL",
+        "reason": "админ Ананьин Дмитрий Алексеевич начислил +1 САМОМУ СЕБЕ"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+1 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 740,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Вангоф Максим Дмитриевич",
+    "phone": "9939094839",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "06.03.26 22:59",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 741,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Кондаков Дмитрий Сергеевич",
+    "phone": "9773554871",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "06.03.26 22:59",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 767,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Кудимов Дмитрий Игоревич",
+    "phone": "9015946261",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "06.03.26 02:27",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 774,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "05.03.26 21:58",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 848,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Вангоф Максим Дмитриевич",
+    "phone": "9939094839",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:19",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +12000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 849,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Кудимов Дмитрий Игоревич",
+    "phone": "9015946261",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:19",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +12000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 850,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Кондаков Дмитрий Сергеевич",
+    "phone": "9773554871",
+    "bonus": 3000.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:19",
+    "comment": "",
+    "reason": "+3000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+3000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +12000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +3000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 766,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "06.03.26 09:45",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 770,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Куликов Илья Олегович",
+    "phone": "9917302572",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "05.03.26 22:35",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 772,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "05.03.26 22:28",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +4500)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 818,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Вангоф Максим Дмитриевич",
+    "phone": "9939094839",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "04.03.26 00:22",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +8000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 819,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Кондаков Дмитрий Сергеевич",
+    "phone": "9773554871",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "04.03.26 00:21",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +8000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 820,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Кудимов Дмитрий Игоревич",
+    "phone": "9015946261",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "04.03.26 00:21",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 4 гостям за 90с (всего +8000)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 894,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 2000.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:24",
+    "comment": "",
+    "reason": "+2000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+2000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +2000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 747,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Петрова Ангелина Дмитриевна",
+    "phone": "9914238988",
+    "bonus": 1500.0,
+    "balance": 0.0,
+    "date": "06.03.26 21:22",
+    "comment": "",
+    "reason": "+1500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1500 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 748,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Борисов Кирилл Александрович",
+    "phone": "9013866552",
+    "bonus": 1500.0,
+    "balance": 0.0,
+    "date": "06.03.26 21:20",
+    "comment": "",
+    "reason": "+1500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1500 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 840,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Чистов Валентин Александрович",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 1300.0,
+    "balance": 0.0,
+    "date": "02.03.26 21:33",
+    "comment": "",
+    "reason": "+1300 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1300 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1300 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 823,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Тимохин Никита Сергеевич",
+    "phone": "9524416961",
+    "bonus": 1100.0,
+    "balance": 0.0,
+    "date": "03.03.26 21:35",
+    "comment": "",
+    "reason": "+1100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1100 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 824,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Cашихин Савва Дмитриевич",
+    "phone": "9055055244",
+    "bonus": 1100.0,
+    "balance": 0.0,
+    "date": "03.03.26 21:33",
+    "comment": "",
+    "reason": "+1100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1100 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 825,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Муратов Виталий Витальевич",
+    "phone": "9160953651",
+    "bonus": 1100.0,
+    "balance": 0.0,
+    "date": "03.03.26 21:33",
+    "comment": "",
+    "reason": "+1100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1100 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 458,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "17.03.26 10:32",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 841,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Чистов Валентин Александрович",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "02.03.26 21:09",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 842,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "02.03.26 21:02",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 890,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Кувалдин Арсений Алексеевич",
+    "phone": "9521954212",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:55",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 891,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Ковалёв Данил Сергеевич",
+    "phone": "9853359363",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:55",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 901,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Абдумаликов Жавохирбек Адахамжон Угли",
+    "phone": "9017694500",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "01.03.26 15:30",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 902,
+    "severity": "HIGH",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Хлопков Иван Сергеевич",
+    "phone": "9855517173",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "01.03.26 15:30",
+    "comment": "",
+    "reason": "+1000 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "HIGH",
+        "reason": "+1000 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 811,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Готин Егор",
+    "fio": "Батраков Дмитрий Андреевич",
+    "phone": "9031118939",
+    "bonus": 900.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:28",
+    "comment": "",
+    "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2600)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2600)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+900 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +900 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 812,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Готин Егор",
+    "fio": "Тёплый Владимир Сергеевич",
+    "phone": "9688400134",
+    "bonus": 850.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:28",
+    "comment": "",
+    "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2600)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2600)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+850 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +850 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 813,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Готин Егор",
+    "fio": "Абдумаликов Жавохирбек Адахамжон Угли",
+    "phone": "9017694500",
+    "bonus": 850.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:27",
+    "comment": "",
+    "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2600)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2600)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+850 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +850 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 743,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Бабаев Павел Романович",
+    "phone": "9629624880",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "06.03.26 21:51",
+    "comment": "",
+    "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +2400)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +2400)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 744,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Калинин Егор Юрьевич",
+    "phone": "9654274436",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "06.03.26 21:50",
+    "comment": "",
+    "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +2400)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +2400)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 745,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "06.03.26 21:50",
+    "comment": "",
+    "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +2400)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +2400)"
+      },
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 856,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Готин Егор",
+    "fio": "Поздникин Никита Сергеевич",
+    "phone": "9850488528",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "02.03.26 15:43",
+    "comment": "",
+    "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2100)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2100)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 857,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Готин Егор",
+    "fio": "Аль-Джанаби Алексей Сами",
+    "phone": "9309426672",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "02.03.26 15:43",
+    "comment": "",
+    "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2100)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2100)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 858,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Готин Егор",
+    "fio": "Акимов Иван Андреевич",
+    "phone": "9776445205",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "02.03.26 15:43",
+    "comment": "",
+    "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2100)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Готин Егор начислил 3 гостям за 90с (всего +2100)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 299,
+    "severity": "HIGH",
+    "rule": "DISPROPORTION",
+    "admin": "Иванова Вера",
+    "fio": "Зверев Никита Алексеевич",
+    "phone": "9854894126",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "22.03.26 23:02",
+    "comment": "первое посещениеп",
+    "reason": "внёс 100₽ → начислено 500 бонусов (×5.0)",
+    "all_rules": [
+      {
+        "rule": "DISPROPORTION",
+        "severity": "HIGH",
+        "reason": "внёс 100₽ → начислено 500 бонусов (×5.0)"
+      }
+    ]
+  },
+  {
+    "row": 419,
+    "severity": "HIGH",
+    "rule": "DISPROPORTION",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Сухов Эрик Михайлович",
+    "phone": "9779061469",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "18.03.26 20:46",
+    "comment": "Колеос - Пополнил 600 нал + 100 бнал",
+    "reason": "внёс 100₽ → начислено 500 бонусов (×5.0)",
+    "all_rules": [
+      {
+        "rule": "DISPROPORTION",
+        "severity": "HIGH",
+        "reason": "внёс 100₽ → начислено 500 бонусов (×5.0)"
+      }
+    ]
+  },
+  {
+    "row": 773,
+    "severity": "HIGH",
+    "rule": "DISPROPORTION",
+    "admin": "Силкин Дмитрий",
+    "fio": "Луценко Игнатий",
+    "phone": "9168423502",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "05.03.26 22:28",
+    "comment": "",
+    "reason": "внёс 50₽ → начислено 500 бонусов (×10.0)",
+    "all_rules": [
+      {
+        "rule": "DISPROPORTION",
+        "severity": "HIGH",
+        "reason": "внёс 50₽ → начислено 500 бонусов (×10.0)"
+      },
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Силкин Дмитрий начислил 3 гостям за 90с (всего +4500)"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 20,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Куренков Артур",
+    "fio": "Ганин Родион Игоревич",
+    "phone": "9856193372",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "31.03.26 16:53",
+    "comment": "В качестве компенсации за выключение света",
+    "reason": "пачка: Куренков Артур начислил 3 гостям за 90с (всего +300)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Куренков Артур начислил 3 гостям за 90с (всего +300)"
+      }
+    ]
+  },
+  {
+    "row": 18,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Куренков Артур",
+    "fio": "Краснов Тимофей Сергеевич",
+    "phone": "9773961792",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "31.03.26 16:54",
+    "comment": "В качестве компенсации за выключение света",
+    "reason": "пачка: Куренков Артур начислил 3 гостям за 90с (всего +300)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Куренков Артур начислил 3 гостям за 90с (всего +300)"
+      }
+    ]
+  },
+  {
+    "row": 19,
+    "severity": "HIGH",
+    "rule": "BATCH",
+    "admin": "Куренков Артур",
+    "fio": "Молочников Артём Евгеньевич",
+    "phone": "9035074595",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "31.03.26 16:54",
+    "comment": "В качестве компенсации за выключение света",
+    "reason": "пачка: Куренков Артур начислил 3 гостям за 90с (всего +300)",
+    "all_rules": [
+      {
+        "rule": "BATCH",
+        "severity": "HIGH",
+        "reason": "пачка: Куренков Артур начислил 3 гостям за 90с (всего +300)"
+      }
+    ]
+  },
+  {
+    "row": 815,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Козлов Дмитрий Эдуардович",
+    "phone": "9771473224",
+    "bonus": 1400.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:04",
+    "comment": "",
+    "reason": "изменение бонусов на +1400 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1400 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 826,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Асланов Артемий",
+    "phone": "9160545527",
+    "bonus": 1400.0,
+    "balance": 0.0,
+    "date": "03.03.26 21:29",
+    "comment": "",
+    "reason": "изменение бонусов на +1400 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1400 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 367,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Куликов Илья Олегович",
+    "phone": "9917302572",
+    "bonus": 1200.0,
+    "balance": 0.0,
+    "date": "20.03.26 22:03",
+    "comment": "",
+    "reason": "изменение бонусов на +1200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 236,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Куренков Артур",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "24.03.26 21:15",
+    "comment": "",
+    "reason": "изменение бонусов на +1000 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 362,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "20.03.26 23:32",
+    "comment": "",
+    "reason": "изменение бонусов на +1000 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 885,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Силкин Дмитрий",
+    "fio": "Морозов Максим Антонович",
+    "phone": "9777015845",
+    "bonus": 1000.0,
+    "balance": 0.0,
+    "date": "01.03.26 19:21",
+    "comment": "",
+    "reason": "изменение бонусов на +1000 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +1000 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 807,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Кретова Виктория Александровна",
+    "phone": "9011839986",
+    "bonus": 850.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:37",
+    "comment": "",
+    "reason": "+850 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+850 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +850 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 808,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Микелов Артем Русланович",
+    "phone": "9919888838",
+    "bonus": 850.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:35",
+    "comment": "",
+    "reason": "+850 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+850 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +850 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 809,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Новиков Роман Владимирович",
+    "phone": "9914363714",
+    "bonus": 850.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:31",
+    "comment": "",
+    "reason": "+850 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+850 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +850 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 810,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Насиров Арслан Насирович",
+    "phone": "9933389612",
+    "bonus": 850.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:29",
+    "comment": "",
+    "reason": "+850 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+850 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +850 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 31,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Кузнецов Савелий Фффф",
+    "phone": "9936048155",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "31.03.26 02:06",
+    "comment": "колесо-Покупай продукцию бара на 400",
+    "reason": "+800 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 787,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Рыжова Анастасия Владимировна",
+    "phone": "9096601822",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "04.03.26 21:49",
+    "comment": "",
+    "reason": "изменение бонусов на +800 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 788,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Аникушина Кристина Александровна",
+    "phone": "9036299842",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "04.03.26 21:49",
+    "comment": "",
+    "reason": "изменение бонусов на +800 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 889,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Абдуллаев Рамазан Рамизович",
+    "phone": "9996050584",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "01.03.26 18:47",
+    "comment": "",
+    "reason": "+800 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 909,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 800.0,
+    "balance": 0.0,
+    "date": "01.03.26 10:36",
+    "comment": "",
+    "reason": "+800 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+800 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +800 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 852,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Кравченко Даниил Николаевич",
+    "phone": "9150331255",
+    "bonus": 750.0,
+    "balance": 0.0,
+    "date": "02.03.26 17:36",
+    "comment": "",
+    "reason": "изменение бонусов на +750 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +750 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 526,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Асланов Артемий",
+    "phone": "9160545527",
+    "bonus": 705.0,
+    "balance": 0.0,
+    "date": "14.03.26 22:30",
+    "comment": "пересадка из-за шумных гостей",
+    "reason": "+705 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+705 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 10,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Кубарева Светлана Александровна",
+    "phone": "9269742809",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "31.03.26 17:45",
+    "comment": "Риз - пополнил на 1000",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 36,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Иванова Вера",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "30.03.26 20:29",
+    "comment": "риз 100",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 87,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "28.03.26 18:57",
+    "comment": "пополнение 1000",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 107,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "28.03.26 03:55",
+    "comment": "Риз пополнение на - 1200",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 169,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "26.03.26 17:31",
+    "comment": "риз пополнение на 1000",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 182,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Химушкин Артём Юрьевич",
+    "phone": "9776098977",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "26.03.26 14:04",
+    "comment": "",
+    "reason": "изменение бонусов на +700 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 297,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Иванова Вера",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "23.03.26 05:41",
+    "comment": "пополнегние 100",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 341,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Левчинский Александр Романович",
+    "phone": "9013345936",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "21.03.26 17:17",
+    "comment": "Риз",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 391,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "19.03.26 20:22",
+    "comment": "РИЗ пополнение через МП - 1426",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 438,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "18.03.26 00:49",
+    "comment": "Риз - пополнил на 1500",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 446,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Зикиряев Мухамед Заиржанович",
+    "phone": "9307097718",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "17.03.26 18:10",
+    "comment": "Риз-пополнение на 1000р",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 473,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Руднева Екатерина Алексеевна",
+    "phone": "9775438652",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "16.03.26 20:05",
+    "comment": "компенсация",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 560,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Мксим Карпинский",
+    "phone": "9804343938",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "14.03.26 16:53",
+    "comment": "Риз",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 561,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Анисимов Роман Максимович",
+    "phone": "9857110419",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "14.03.26 16:51",
+    "comment": "Риз",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 601,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "12.03.26 22:28",
+    "comment": "Риз",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 602,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Демидов Максим Романович",
+    "phone": "9998554817",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "12.03.26 21:43",
+    "comment": "Риз",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 887,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "01.03.26 18:51",
+    "comment": "",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 888,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Калинин Егор Юрьевич",
+    "phone": "9654274436",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "01.03.26 18:51",
+    "comment": "",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 892,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Кувалдин Арсений Алексеевич",
+    "phone": "9521954212",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:51",
+    "comment": "",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 893,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Силкин Дмитрий",
+    "fio": "Ковалёв Данил Сергеевич",
+    "phone": "9853359363",
+    "bonus": 700.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:51",
+    "comment": "",
+    "reason": "+700 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+700 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 736,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Чистов Валентин Александрович",
+    "fio": "Бобкова Анастасия Сергеевна",
+    "phone": "9778810140",
+    "bonus": 600.0,
+    "balance": 0.0,
+    "date": "07.03.26 11:58",
+    "comment": "",
+    "reason": "+600 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+600 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +600 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 737,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Чистов Валентин Александрович",
+    "fio": "Гуджеджиани Руслан Тенгизович",
+    "phone": "9013827270",
+    "bonus": 600.0,
+    "balance": 0.0,
+    "date": "07.03.26 11:58",
+    "comment": "",
+    "reason": "+600 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+600 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +600 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 847,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Александров Андрей Александрович",
+    "phone": "9254296112",
+    "bonus": 600.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:21",
+    "comment": "",
+    "reason": "изменение бонусов на +600 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +600 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 106,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Гусев Александр Александрович",
+    "phone": "9265277478",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "28.03.26 04:33",
+    "comment": "Новый пользователь",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 223,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Цатуров Армен Романович",
+    "phone": "9524530349",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "25.03.26 00:42",
+    "comment": "Колесо - покупка бара на 480",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 457,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Телков Вячеслав Витальевич",
+    "phone": "9017082750",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "17.03.26 14:56",
+    "comment": "колесо",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 475,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Руднева Екатерина Алексеевна",
+    "phone": "9775438652",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "16.03.26 20:01",
+    "comment": "",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 481,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Гребешков Максим Александрович",
+    "phone": "9157793560",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "16.03.26 17:59",
+    "comment": "",
+    "reason": "изменение бонусов на +500 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 490,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Комиссаров Дмитрий Сергеевич",
+    "phone": "9912770684",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "16.03.26 02:15",
+    "comment": "Колесо - пополнение на 720",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 491,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Шафоростов Алексей Дмитриевич",
+    "phone": "9777699098",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "16.03.26 02:14",
+    "comment": "Колесо - пополнение на 720",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 516,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Левчинский Александр Романович",
+    "phone": "9013345936",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "15.03.26 14:14",
+    "comment": "Колесо",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 545,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Левчинский Александр Романович",
+    "phone": "9013345936",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "14.03.26 18:36",
+    "comment": "колесо",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 660,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Телков Вячеслав Витальевич",
+    "phone": "9017082750",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "10.03.26 20:14",
+    "comment": "Новый пользователь",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 862,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "02.03.26 14:45",
+    "comment": "",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 874,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Буданова Надежда",
+    "fio": "Евгений Сотников",
+    "phone": "9250656566",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "02.03.26 00:36",
+    "comment": "",
+    "reason": "+500 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+500 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 883,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Силкин Дмитрий",
+    "fio": "Джафаров Рамис Интигамович",
+    "phone": "9773945550",
+    "bonus": 500.0,
+    "balance": 0.0,
+    "date": "01.03.26 19:32",
+    "comment": "",
+    "reason": "изменение бонусов на +500 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +500 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 564,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Кузнецов Иван Владимирович",
+    "phone": "9778767455",
+    "bonus": 415.0,
+    "balance": 0.0,
+    "date": "14.03.26 16:18",
+    "comment": "Не работал LanGame а человек брал пакет",
+    "reason": "+415 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+415 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 565,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Гулиан Никита Николаевич",
+    "phone": "9778946214",
+    "bonus": 415.0,
+    "balance": 0.0,
+    "date": "14.03.26 16:18",
+    "comment": "Не работал LanGame а человек брал пакет",
+    "reason": "+415 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+415 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 566,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Мксим Карпинский",
+    "phone": "9804343938",
+    "bonus": 415.0,
+    "balance": 0.0,
+    "date": "14.03.26 16:16",
+    "comment": "Не работал LanGame а человек брал пакет",
+    "reason": "+415 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+415 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 567,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Анисимов Роман Максимович",
+    "phone": "9857110419",
+    "bonus": 415.0,
+    "balance": 0.0,
+    "date": "14.03.26 16:15",
+    "comment": "Не работал lanGame люди брали пакет",
+    "reason": "+415 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+415 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 845,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Александров Андрей Александрович",
+    "phone": "9254296112",
+    "bonus": 400.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:22",
+    "comment": "",
+    "reason": "изменение бонусов на +400 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +400 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 855,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Борисов Кирилл Александрович",
+    "phone": "9013866552",
+    "bonus": 400.0,
+    "balance": 0.0,
+    "date": "02.03.26 15:46",
+    "comment": "",
+    "reason": "+400 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+400 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +400 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 45,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Струнина Полина",
+    "fio": "Сайкин Михаил Игоревич",
+    "phone": "9997151178",
+    "bonus": 390.0,
+    "balance": 0.0,
+    "date": "29.03.26 23:45",
+    "comment": "Гость по ошибке закрыл пакет 5ч",
+    "reason": "+390 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+390 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 659,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 325.0,
+    "balance": 0.0,
+    "date": "10.03.26 20:18",
+    "comment": "5500 - привел друга",
+    "reason": "+325 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+325 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 264,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 250.0,
+    "balance": 0.0,
+    "date": "24.03.26 00:36",
+    "comment": "Пополнил на 970",
+    "reason": "+250 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+250 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 814,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Козлов Константинтин Эдуардович",
+    "phone": "9775454939",
+    "bonus": 250.0,
+    "balance": 0.0,
+    "date": "04.03.26 01:04",
+    "comment": "",
+    "reason": "изменение бонусов на +250 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +250 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 53,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Ромашин Илья Александрович",
+    "phone": "9017797620",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "29.03.26 19:48",
+    "comment": "Акция приведи друга и получи бонус равный сумме его пополнению друг пополнил на 200 - 7632",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 170,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Акимов Иван Андреевич",
+    "phone": "9776445205",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "26.03.26 17:23",
+    "comment": "риз пополнил на 780",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 336,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Семягин Максим Евгеньевич",
+    "phone": "9163018813",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "21.03.26 19:01",
+    "comment": "риз",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 361,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "20.03.26 23:33",
+    "comment": "",
+    "reason": "изменение бонусов на +200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 368,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Выродов Владислав Эрнестович",
+    "phone": "9299833639",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "20.03.26 21:58",
+    "comment": "",
+    "reason": "изменение бонусов на +200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 521,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Куренков Артур",
+    "fio": "Петров Кирилл Владимирович",
+    "phone": "9045311691",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "15.03.26 01:18",
+    "comment": "",
+    "reason": "изменение бонусов на +200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 575,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "13.03.26 21:50",
+    "comment": "за пополнение на 700 р",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 762,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Аль-Джанаби Алексей Сами",
+    "phone": "9309426672",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "06.03.26 11:04",
+    "comment": "РИЗ",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 763,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Акимов Иван Андреевич",
+    "phone": "9776445205",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "06.03.26 11:02",
+    "comment": "РИЗ\\",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 843,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Сабитов Муродилжон Дильшатовьч",
+    "phone": "9169706988",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "02.03.26 20:32",
+    "comment": "",
+    "reason": "+200 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+200 бонусов без кассы в ±24ч"
+      },
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 881,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Буданова Надежда",
+    "fio": "Александров Андрей Александрович",
+    "phone": "9254296112",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "01.03.26 22:24",
+    "comment": "",
+    "reason": "изменение бонусов на +200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 896,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Силкин Дмитрий",
+    "fio": "Монаенков Никас",
+    "phone": "9055633356",
+    "bonus": 200.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:18",
+    "comment": "",
+    "reason": "изменение бонусов на +200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +200 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 141,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Струнина Полина",
+    "fio": "Лев Волоза",
+    "phone": "9157545967",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "27.03.26 13:00",
+    "comment": "колесо пополнение на 500",
+    "reason": "+150 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+150 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 162,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Левчинский Александр Романович",
+    "phone": "9013345936",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "26.03.26 20:38",
+    "comment": "Бар на 560",
+    "reason": "+150 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+150 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 275,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Кузнецов Савелий Фффф",
+    "phone": "9936048155",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "23.03.26 20:37",
+    "comment": "",
+    "reason": "изменение бонусов на +150 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +150 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 326,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Иванова Вера",
+    "fio": "Невретдинов Андрей Рушанович",
+    "phone": "9779263556",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "21.03.26 21:48",
+    "comment": "Компенсация за неудобства (не смог подтянуть кронштейн, гостя пришлось пересесть - нет 6-ти гранников)",
+    "reason": "+150 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+150 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 327,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Иванова Вера",
+    "fio": "Асавцева Ксения Сергеевна",
+    "phone": "9853054650",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "21.03.26 21:48",
+    "comment": "Компенсация за неудобства (не смог подтянуть кронштейн, гостя пришлось пересесть - нет 6-ти гранников)",
+    "reason": "+150 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+150 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 544,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Зикиряев Мухамед Заиржанович",
+    "phone": "9307097718",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "14.03.26 18:38",
+    "comment": "колесо",
+    "reason": "+150 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+150 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 833,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Луценко Игнатий",
+    "phone": "9168423502",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "03.03.26 16:23",
+    "comment": "Бар 400",
+    "reason": "+150 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+150 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 878,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Буданова Надежда",
+    "fio": "Александров Андрей Александрович",
+    "phone": "9254296112",
+    "bonus": 150.0,
+    "balance": 0.0,
+    "date": "01.03.26 22:27",
+    "comment": "",
+    "reason": "изменение бонусов на +150 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +150 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 17,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Куренков Артур",
+    "fio": "Синельников Артём Дмитриевич",
+    "phone": "9100004025",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "31.03.26 16:55",
+    "comment": "",
+    "reason": "изменение бонусов на +100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 46,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Струнина Полина",
+    "fio": "Миркамолов Рустам Бахтиёрович",
+    "phone": "9858882680",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "29.03.26 23:09",
+    "comment": "риз пополнение на 500",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 83,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Бабаев Павел Романович",
+    "phone": "9629624880",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "28.03.26 19:59",
+    "comment": "Риз пополнение на 650",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 114,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "27.03.26 23:02",
+    "comment": "Риз - пополнили на 700",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 221,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Ромашин Илья Александрович",
+    "phone": "9017797620",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "25.03.26 10:06",
+    "comment": "Бар - 510",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 238,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "24.03.26 20:42",
+    "comment": "Риз",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 263,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "24.03.26 00:36",
+    "comment": "Пополнил на 700",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 301,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Иванова Вера",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "22.03.26 22:29",
+    "comment": "пополнение на 500",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 342,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Акимов Иван Андреевич",
+    "phone": "9776445205",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "21.03.26 17:15",
+    "comment": "Риз",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 422,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Москалев Сергей Михайлович",
+    "phone": "9057069811",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "18.03.26 20:39",
+    "comment": "Колесо 100",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 435,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Нороян Сергей Багдасарович",
+    "phone": "9103281338",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "18.03.26 13:44",
+    "comment": "РИЗ - пополнил 500",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 454,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Телков Вячеслав Витальевич",
+    "phone": "9017082750",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "17.03.26 14:57",
+    "comment": "Риз-студентам",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 455,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "17.03.26 14:57",
+    "comment": "Риз-студентам",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 456,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Готин Егор",
+    "fio": "Дмитриев Демид Дмитриевич",
+    "phone": "9521725500",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "17.03.26 14:56",
+    "comment": "колесо",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 462,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Герасимов Виктор",
+    "fio": "Шаряфетдинов Ренат Вадимович",
+    "phone": "9663124925",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "17.03.26 00:28",
+    "comment": "",
+    "reason": "изменение бонусов на +100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 501,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Шенгелия Кристина Ираклиевна",
+    "phone": "9653888511",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "15.03.26 21:25",
+    "comment": "Риз - пополнение на 500",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 572,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Куликов Илья Олегович",
+    "phone": "9917302572",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "13.03.26 22:56",
+    "comment": "",
+    "reason": "изменение бонусов на +100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 630,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Теплов Данила Александрович",
+    "phone": "9296831712",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "11.03.26 22:42",
+    "comment": "РИЗ",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 775,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Шенгелия Кристина Ираклиевна",
+    "phone": "9653888511",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "05.03.26 20:50",
+    "comment": "РИЗ",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 776,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "05.03.26 20:48",
+    "comment": "РИЗ",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 777,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Бабаев Павел Романович",
+    "phone": "9629624880",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "05.03.26 20:40",
+    "comment": "РИЗ",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 831,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Филиппова Кира Игоревна",
+    "phone": "9057737271",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "03.03.26 19:45",
+    "comment": "РИЗ",
+    "reason": "+100 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+100 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 868,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Буданова Надежда",
+    "fio": "Козлов Дмитрий Эдуардович",
+    "phone": "9771473224",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "02.03.26 01:31",
+    "comment": "",
+    "reason": "изменение бонусов на +100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 869,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Буданова Надежда",
+    "fio": "Козлов Константинтин Эдуардович",
+    "phone": "9775454939",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "02.03.26 01:30",
+    "comment": "",
+    "reason": "изменение бонусов на +100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 870,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Буданова Надежда",
+    "fio": "Козлов Константинтин Эдуардович",
+    "phone": "9775454939",
+    "bonus": 100.0,
+    "balance": 0.0,
+    "date": "02.03.26 01:30",
+    "comment": "",
+    "reason": "изменение бонусов на +100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 846,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Александров Андрей Александрович",
+    "phone": "9254296112",
+    "bonus": 60.0,
+    "balance": 0.0,
+    "date": "02.03.26 18:22",
+    "comment": "",
+    "reason": "изменение бонусов на +60 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +60 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 228,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Куренков Артур",
+    "fio": "Миркамолов Рустам Бахтиёрович",
+    "phone": "9858882680",
+    "bonus": 50.0,
+    "balance": 0.0,
+    "date": "24.03.26 23:28",
+    "comment": "Компенсировал за потраченное время на фикс микрофона в игре",
+    "reason": "+50 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+50 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 629,
+    "severity": "MED",
+    "rule": "NO_CASH",
+    "admin": "Герасимов Виктор",
+    "fio": "Теплов Данила Александрович",
+    "phone": "9296831712",
+    "bonus": 50.0,
+    "balance": 0.0,
+    "date": "11.03.26 23:27",
+    "comment": "Фикс наушников",
+    "reason": "+50 бонусов без кассы в ±24ч",
+    "all_rules": [
+      {
+        "rule": "NO_CASH",
+        "severity": "MED",
+        "reason": "+50 бонусов без кассы в ±24ч"
+      }
+    ]
+  },
+  {
+    "row": 895,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Силкин Дмитрий",
+    "fio": "Кушев Александр Сергеевич",
+    "phone": "9998094977",
+    "bonus": 50.0,
+    "balance": 0.0,
+    "date": "01.03.26 17:20",
+    "comment": "",
+    "reason": "изменение бонусов на +50 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на +50 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 867,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Буданова Надежда",
+    "fio": "Козлов Константинтин Эдуардович",
+    "phone": "9775454939",
+    "bonus": -100.0,
+    "balance": 0.0,
+    "date": "02.03.26 01:31",
+    "comment": "",
+    "reason": "изменение бонусов на -100 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на -100 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 479,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Гребешков Максим Александрович",
+    "phone": "9157793560",
+    "bonus": -400.0,
+    "balance": 0.0,
+    "date": "16.03.26 18:01",
+    "comment": "",
+    "reason": "изменение бонусов на -400 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на -400 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 181,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Ананьин Дмитрий Алексеевич",
+    "fio": "Химушкин Артём Юрьевич",
+    "phone": "9776098977",
+    "bonus": -700.0,
+    "balance": 0.0,
+    "date": "26.03.26 14:04",
+    "comment": "",
+    "reason": "изменение бонусов на -700 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на -700 без комментария"
+      }
+    ]
+  },
+  {
+    "row": 366,
+    "severity": "MED",
+    "rule": "NO_COMMENT",
+    "admin": "Готин Егор",
+    "fio": "Куликов Илья Олегович",
+    "phone": "9917302572",
+    "bonus": -1200.0,
+    "balance": 0.0,
+    "date": "20.03.26 22:03",
+    "comment": "",
+    "reason": "изменение бонусов на -1200 без комментария",
+    "all_rules": [
+      {
+        "rule": "NO_COMMENT",
+        "severity": "MED",
+        "reason": "изменение бонусов на -1200 без комментария"
+      }
+    ]
+  }
+]
